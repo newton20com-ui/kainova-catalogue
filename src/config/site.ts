@@ -32,8 +32,8 @@ export const siteConfig: SiteConfig = {
   kainovaOfferNotice: "Offre KAINOVA Catalogue — à partir de 70 000 FCFA",
   kainovaCredit: "Conçu avec KAINOVA WEB",
   whatsapp: {
-    phoneNumber: "", // Mode simulation par défaut pour la démo sans faux numéro
-    displayNumber: "+226 -- -- -- -- (Simulation)",
+    phoneNumber: "22674313552",
+    displayNumber: "+226 74 31 35 52",
     defaultMessage:
       "Bonjour KALYA ÉQUIPEMENTS, je souhaite obtenir des renseignements concernant vos équipements professionnels.",
     productInquiryTemplate: (name: string, ref: string) =>
@@ -50,3 +50,4 @@ export const siteConfig: SiteConfig = {
     { label: "Assistance directe", value: "Via WhatsApp" },
   ],
 };
+

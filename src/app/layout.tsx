@@ -1,3 +1,4 @@
+import Professional from "./Professional";
 import type { Metadata } from "next";
 import { Inter, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
@@ -41,13 +42,14 @@ export default function RootLayout({
   return (
     <html lang="fr" className={`${jakarta.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col bg-[#F7F8F6] text-[#102238] font-sans">
-        <WhatsAppProvider>
+        <Professional><WhatsAppProvider>
           <Navbar />
           <main className="flex-1">{children}</main>
           <Footer />
           <WhatsAppModal />
-        </WhatsAppProvider>
+        </WhatsAppProvider></Professional>
       </body>
     </html>
   );
 }
+
